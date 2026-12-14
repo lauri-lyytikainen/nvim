@@ -545,7 +545,7 @@ later(function() require('mini.input').setup() end)
 -- highlight all target matches. Example usage:
 -- - `fxff` - move *f*orward onto next character "x", then next, and next again
 -- - `dt)` - *d*elete *t*ill next closing parenthesis (`)`)
-later(function() require('mini.jump').setup() end)
+-- later(function() require('mini.jump').setup() end)
 
 -- Jump within visible lines to pre-defined spots via iterative label filtering.
 -- Spots are computed by a configurable spotter function. Example usage:
@@ -557,11 +557,11 @@ later(function() require('mini.jump').setup() end)
 --
 -- See also:
 -- - `:h MiniJump2d.gen_spotter` - list of available spotters
-later(function()
-  require('mini.jump2d').setup({
-    labels = 'asdfjklweruio'
-  })
-end)
+-- later(function()
+--   require('mini.jump2d').setup({
+--     labels = 'asdfjklweruio'
+--   })
+-- end)
 
 -- Special key mappings. Provides helpers to map:
 -- - Multi-step actions. Apply action 1 if condition is met; else apply

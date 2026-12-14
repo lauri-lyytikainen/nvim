@@ -294,4 +294,9 @@ nmap_leader('vl', '<Cmd>lua MiniVisits.add_label()<CR>', 'Add label')
 nmap_leader('vL', '<Cmd>lua MiniVisits.remove_label()<CR>', 'Remove label')
 -- bind noh
 nmap_leader('/', '<Cmd>noh<CR>', 'noh')
+-- Clear multicursors
+nmap_leader('q', function()
+  local ns = vim.api.nvim_create_namespace("nvim.multicursor")
+  vim.api.nvim_buf_clear_namespace(0, ns, 0, -1)
+end , 'clear cursors')
 -- stylua: ignore end

@@ -57,6 +57,7 @@ now_if_args(function()
     "lua",
     "vimdoc",
     "markdown",
+    "diff",
     -- Add here more languages with which you want to use tree-sitter
     -- To see available languages:
     -- - Execute `:=require('nvim-treesitter').get_available()`
@@ -208,14 +209,14 @@ Config.now(function()
     --    'https://github.com/Shatur/neovim-ayu',
     "https://github.com/xiyaowong/transparent.nvim",
     "https://github.com/ellisonleao/gruvbox.nvim",
-    'https://github.com/Senal-D-A-Gunaratna/matugen.nvim',
+    -- 'https://github.com/Senal-D-A-Gunaratna/matugen.nvim',
   })
   require("transparent").setup()
-  require('matugen').setup({
-    palette_path = "~/.cache/matugen/nvim-colors.json"
-  })
+  -- require('matugen').setup({
+  --   palette_path = "~/.cache/matugen/nvim-colors.json"
+  -- })
   --
   --   -- Enable only one
-  vim.cmd("color gruvbox")
+  vim.cmd("color minisummer")
   vim.cmd("TransparentEnable")
 end)
