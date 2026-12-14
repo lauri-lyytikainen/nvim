@@ -10,17 +10,17 @@
 
 -- An example helper to create a Normal mode mapping
 local nmap = function(lhs, rhs, desc)
-  -- See `:h vim.keymap.set()`
-  vim.keymap.set('n', lhs, rhs, { desc = desc })
+	-- See `:h vim.keymap.set()`
+	vim.keymap.set("n", lhs, rhs, { desc = desc })
 end
 
 -- Terminal mode esc override
-vim.keymap.set('t', '<Esc>', [[<C-\><C-n>]], { desc = 'Exit internal terminal mode' })
+vim.keymap.set("t", "<Esc>", [[<C-\><C-n>]], { desc = "Exit internal terminal mode" })
 
 -- Paste linewise before/after current line
 -- Usage: `yiw` to yank a word and `]p` to put it on the next line.
-nmap('[p', '<Cmd>exe "iput! " . v:register<CR>', 'Paste Above')
-nmap(']p', '<Cmd>exe "iput "  . v:register<CR>', 'Paste Below')
+nmap("[p", '<Cmd>exe "iput! " . v:register<CR>', "Paste Above")
+nmap("]p", '<Cmd>exe "iput "  . v:register<CR>', "Paste Below")
 
 -- Many general mappings are created by 'mini.basics'. See 'plugin/30_mini.lua'
 
@@ -298,5 +298,5 @@ nmap_leader('/', '<Cmd>noh<CR>', 'noh')
 nmap_leader('q', function()
   local ns = vim.api.nvim_create_namespace("nvim.multicursor")
   vim.api.nvim_buf_clear_namespace(0, ns, 0, -1)
-end , 'clear cursors')
+end, 'clear cursors')
 -- stylua: ignore end
